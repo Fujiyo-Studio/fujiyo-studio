@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import { MarkSprite } from './components/Mark'
 import { Contact } from './sections/Contact'
 import { Faq } from './sections/Faq'
@@ -26,6 +27,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <Analytics />
     </>
   )
 }
